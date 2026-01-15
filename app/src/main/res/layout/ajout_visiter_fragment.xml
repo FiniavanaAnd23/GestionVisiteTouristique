@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Visiter.AjoutVisiterFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/titleAddVisiter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reservation pour une visite"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:layout_editor_absoluteY="16dp"
+            tools:ignore="MissingConstraints" />
+
+        <EditText
+            android:id="@+id/numVisiteur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Entrer le numero du visiteur"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/numSite"
+            app:layout_constraintTop_toBottomOf="@+id/titleAddVisiter"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <EditText
+            android:id="@+id/numSite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Entrer le numero du site"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/date"
+            app:layout_constraintTop_toBottomOf="@+id/numVisiteur"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <EditText
+            android:id="@+id/date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Entrer la date du visite"
+            app:layout_constraintBottom_toTopOf="@+id/nbjour"
+            app:layout_constraintTop_toBottomOf="@+id/numSite"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <Button
+            android:id="@+id/addVisiter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ajouter"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btn_retour_ajout_visite"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/nbjour" />
+
+        <EditText
+            android:id="@+id/nbjour"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Entrer le nombre de jour du visite"
+            android:inputType="number"
+            app:layout_constraintBottom_toTopOf="@+id/addVisiter"
+            app:layout_constraintTop_toBottomOf="@+id/date"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <Button
+            android:id="@+id/btn_retour_ajout_visite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Retour"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/addVisiter"
+            app:layout_constraintTop_toBottomOf="@+id/nbjour" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

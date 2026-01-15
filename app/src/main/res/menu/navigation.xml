@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_baseline_home_24"
+            android:title="Accueil" />
+        <item android:title="Gestion">
+            <menu>
+                <item
+                    android:id="@+id/nav_visiteur"
+                    android:icon="@drawable/ic_baseline_person_pin_24"
+                    android:title="Visiteur" />
+                <item
+                    android:id="@+id/nav_site"
+                    android:icon="@drawable/ic_baseline_room_24"
+                    android:title="Site" />
+                <item
+                    android:id="@+id/nav_visiter"
+                    android:icon="@drawable/ic_baseline_assignment_ind_24"
+                    android:title="Visite" />
+            </menu>
+        </item>
+        <item android:title="Statistique">
+            <menu>
+                <item
+                    android:id="@+id/nav_effectif"
+                    android:icon="@drawable/ic_baseline_vertical_split_24"
+                    android:title="Liste des visiteurs" />
+                <item
+                    android:id="@+id/nav_montant"
+                    android:icon="@drawable/ic_baseline_table_view_24"
+                    android:title="Effectif et montant" />
+            </menu>
+        </item>
+        <item tools:ignore="MenuTitle">
+            <menu>
+                <item
+                    android:id="@+id/action_quit"
+                    android:icon="@drawable/ic_baseline_cancel_24"
+                    android:title="Quitter" />
+            </menu>
+        </item>
+    </group>
+</menu>

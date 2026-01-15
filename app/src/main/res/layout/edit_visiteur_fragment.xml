@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Visiteur.EditVisiteurFragment">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/textNumeroVisiteur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Numero du visiteur"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/voirNumeroVisiteur"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:layout_editor_absoluteX="23dp"
+            tools:ignore="MissingConstraints" />
+
+        <EditText
+            android:id="@+id/voirNumeroVisiteur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:editable="false"
+            android:ems="10"
+            android:inputType="textPersonName"
+            android:text=""
+            app:layout_constraintBottom_toTopOf="@+id/textNomVisiteur"
+            app:layout_constraintTop_toBottomOf="@+id/textNumeroVisiteur"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <TextView
+            android:id="@+id/textNomVisiteur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom du visiteur"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/voirNomVisiteur"
+            app:layout_constraintTop_toBottomOf="@+id/voirNumeroVisiteur"
+            tools:layout_editor_absoluteX="23dp"
+            tools:ignore="MissingConstraints" />
+
+        <EditText
+            android:id="@+id/voirNomVisiteur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="textPersonName"
+            android:text=""
+            app:layout_constraintBottom_toTopOf="@+id/textAdresse"
+            app:layout_constraintTop_toBottomOf="@+id/textNomVisiteur" />
+
+        <TextView
+            android:id="@+id/textAdresse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Adresse"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/voirAdresse"
+            app:layout_constraintTop_toBottomOf="@+id/voirNomVisiteur"
+            tools:layout_editor_absoluteX="23dp"
+            tools:ignore="MissingConstraints" />
+
+        <EditText
+            android:id="@+id/voirAdresse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/modifierVisiteur"
+            app:layout_constraintTop_toBottomOf="@+id/textAdresse" />
+
+        <Button
+            android:id="@+id/backVisiteur"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="Retour"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/modifierVisiteur"
+            tools:layout_editor_absoluteX="37dp"
+            tools:ignore="MissingConstraints" />
+
+        <Button
+            android:id="@+id/supprimerVisiteur"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="Supprimer"
+            app:backgroundTint="#F44336"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/modifierVisiteur"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteY="521dp" />
+
+        <Button
+            android:id="@+id/modifierVisiteur"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="Modifier"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toTopOf="@+id/backVisiteur"
+            app:layout_constraintEnd_toStartOf="@+id/supprimerVisiteur"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/voirAdresse" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</FrameLayout>

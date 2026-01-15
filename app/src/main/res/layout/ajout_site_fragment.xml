@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Site.AjoutSiteFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/addSite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ajout d'un nouveau site"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/numSiteAdd"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="47dp" />
+
+        <EditText
+            android:id="@+id/numSiteAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Entrer un numero du site"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/nomSiteAdd"
+            app:layout_constraintTop_toBottomOf="@+id/addSite"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <EditText
+            android:id="@+id/nomSiteAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Entrer le nom du site"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/lieuAdd"
+            app:layout_constraintTop_toBottomOf="@+id/numSiteAdd"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <EditText
+            android:id="@+id/lieuAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Lieu du site"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/tarifAdd"
+            app:layout_constraintTop_toBottomOf="@+id/nomSiteAdd"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="43dp" />
+
+        <EditText
+            android:id="@+id/tarifAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Tarif Journalière"
+            android:inputType="number"
+            app:layout_constraintBottom_toTopOf="@+id/ajouterSite"
+            app:layout_constraintTop_toBottomOf="@+id/lieuAdd"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <Button
+            android:id="@+id/ajouterSite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ajouter"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btn_retour_ajout_site"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tarifAdd"
+            tools:ignore="MissingConstraints" />
+
+        <Button
+            android:id="@+id/btn_retour_ajout_site"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Retour"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/ajouterSite"
+            app:layout_constraintTop_toBottomOf="@+id/tarifAdd"
+            tools:ignore="MissingConstraints" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</FrameLayout>

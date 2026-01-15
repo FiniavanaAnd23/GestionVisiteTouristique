@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Site.EditSiteFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="60dp">
+
+        <TextView
+            android:id="@+id/textNumeroSite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Numero du site"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/voirNumeroSite"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <EditText
+            android:id="@+id/voirNumeroSite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:editable="false"
+            android:ems="10"
+            android:inputType="textPersonName"
+            android:text=""
+            app:layout_constraintBottom_toTopOf="@+id/textNomSite"
+            app:layout_constraintTop_toBottomOf="@+id/textNumeroSite"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <TextView
+            android:id="@+id/textNomSite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nom du site"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/voirNomSite"
+            app:layout_constraintTop_toBottomOf="@+id/voirNumeroSite"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <TextView
+            android:id="@+id/textTarif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tarif Journaliere"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/voirTarif"
+            app:layout_constraintTop_toBottomOf="@+id/lieu"
+            tools:layout_editor_absoluteX="16dp"
+            tools:ignore="MissingConstraints" />
+
+        <EditText
+            android:id="@+id/voirTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="number"
+            app:layout_constraintBottom_toTopOf="@+id/modifierSite"
+            app:layout_constraintTop_toBottomOf="@+id/textTarif"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <EditText
+            android:id="@+id/voirNomSite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="textPersonName"
+            android:text=""
+            app:layout_constraintBottom_toTopOf="@+id/textLieu"
+            app:layout_constraintTop_toBottomOf="@+id/textNomSite"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <Button
+            android:id="@+id/backSite"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="Retour"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/modifierSite"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="37dp" />
+
+        <Button
+            android:id="@+id/supprimerSite"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="Supprimer"
+            app:backgroundTint="#F44336"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/modifierSite"
+            tools:layout_editor_absoluteY="501dp"
+            tools:ignore="MissingConstraints" />
+
+        <Button
+            android:id="@+id/modifierSite"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:text="Modifier"
+            app:backgroundTint="#4CAF50"
+            app:layout_constraintBottom_toTopOf="@+id/backSite"
+            app:layout_constraintEnd_toStartOf="@+id/supprimerSite"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/voirTarif"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/textLieu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lieu du site"
+            android:textSize="18sp"
+            app:layout_constraintBottom_toTopOf="@+id/lieu"
+            app:layout_constraintTop_toBottomOf="@+id/voirNomSite"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="16dp" />
+
+        <EditText
+            android:id="@+id/lieu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="textPersonName"
+            app:layout_constraintBottom_toTopOf="@+id/textTarif"
+            app:layout_constraintTop_toBottomOf="@+id/textLieu"
+            tools:layout_editor_absoluteX="17dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>
